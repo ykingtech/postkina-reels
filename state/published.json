@@ -29,6 +29,12 @@
       "videoId": "1425377689202994",
       "facebookUrl": "https://www.facebook.com/reel/1425377689202994",
       "publishedAt": "2026-10-30T09:59:27.076Z"
+    },
+    "2026-12-03": {
+      "postId": "postkina-ai-1796212860655",
+      "videoId": "1193157180050791",
+      "facebookUrl": "https://www.facebook.com/reel/1193157180050791",
+      "publishedAt": "2026-12-04T01:08:21.715Z"
     }
   },
   "publishedPostIds": [
@@ -38,12 +44,13 @@
     "postkina-ai-1792303416708",
     "postkina-ai-1792389854746",
     "postkina-ai-1792580499138",
-    "postkina-ai-1792512123272"
+    "postkina-ai-1792512123272",
+    "postkina-ai-1796212860655"
   ],
   "lastRun": {
-    "postId": "postkina-ai-1792512123272",
-    "videoId": "1425377689202994",
-    "facebookUrl": "https://www.facebook.com/reel/1425377689202994",
-    "publishedAt": "2026-10-30T09:59:27.076Z"
+    "postId": "postkina-ai-1796212860655",
+    "videoId": "1193157180050791",
+    "facebookUrl": "https://www.facebook.com/reel/1193157180050791",
+    "publishedAt": "2026-12-04T01:08:21.715Z"
   }
 }
